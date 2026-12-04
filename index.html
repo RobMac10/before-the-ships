@@ -6,12 +6,20 @@
 <title>Before the Ships · Reopen the Record: Australian Histories</title>
 <meta name="description" content="A class investigation: Deep Time, the plate at Cape Inscription in 1616, and the wreck of the Batavia in 1629.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="assets/style.css?v=20261126a">
-<link rel="stylesheet" href="assets/extra.css?v=20261126a">
+<link rel="stylesheet" href="assets/style.css?v=20261204h">
+<link rel="stylesheet" href="assets/extra.css?v=20261204h">
 <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="assets/claim.css?v=20261126a">
-  <link rel="stylesheet" href="assets/image-fit.css?v=20261126a">
-  <link rel="stylesheet" href="assets/deep-time-tab.css?v=20261126a">
+<link rel="stylesheet" href="assets/claim.css?v=20261204h">
+  <link rel="stylesheet" href="assets/image-fit.css?v=20261204h">
+  <link rel="stylesheet" href="assets/deep-time-tab.css?v=20261204h">
+<style id="hero-img-css">
+.hero-img{margin:1.1rem auto 1.3rem;max-width:960px;padding:0 16px;box-sizing:border-box}
+.hero-img.hero-in{padding:0;max-width:none}
+#hero-img img{display:block;width:100%;height:auto;max-width:100%;max-height:min(60vh,440px);object-fit:contain;margin:0 auto;background:rgba(127,127,127,.14);border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.hero-img figcaption{font:.84rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:.5rem;color:inherit;opacity:.88}
+.hero-img figcaption a{color:inherit;text-decoration:underline}
+@media print{#hero-img img{max-height:8cm;box-shadow:none}}
+</style>
 </head>
 <body data-store="before-the-ships-v1" data-aliases='{"case":"read","finding":"decide","my-finding":"decide","supersleuths":"sleuth","super-sleuths":"sleuth","teacher":"sleuth","map":"maps","timeline":"maps"}'>
 <a class="skip" href="#main">Skip to the investigation</a>
@@ -28,7 +36,11 @@
     </div>
   </div>
   <p class="open-line"><em>Open the file.</em> Read the opener. Read what is agreed. Ask nine witnesses the same three questions. Then write your finding.</p>
-  <nav class="tabs" role="tablist" aria-label="Sections">
+  <figure class="hero-img" id="hero-img" style="max-width:411px">
+  <img src="assets/hero-before-the-ships.jpg?v=20261204h" width="379" height="543" alt="A page of old printed Dutch text in black type, with a large decorated first letter at the top." fetchpriority="high" decoding="async">
+  <figcaption><span class="hero-lead">The first page of the 1647 printed account of the wreck of the Batavia.</span> Page 1 of Ongeluckige voyagie, van’t schip Batavia (Amsterdam, 1647), the printed account of the Batavia disaster, taken from François Pelsaert’s journal. Scan from a facsimile (Hordern House, 1994) on Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Ongeluckige_voyagie_vant_schip_Batavia_(Page_1).jpg" target="_blank" rel="noopener">Source page ↗</a>. Public domain.</figcaption>
+</figure>
+<nav class="tabs" role="tablist" aria-label="Sections">
     <button role="tab" id="tab-opener" aria-controls="opener" aria-selected="true" data-tab="opener">1. Opener</button>
     <button role="tab" id="tab-read" aria-controls="read" aria-selected="false" data-tab="read">2. Read</button>
     <button role="tab" id="tab-ask" aria-controls="ask" aria-selected="false" data-tab="ask">3. Ask</button>
@@ -385,7 +397,7 @@
 </div>
 <script>window.BONUS = {"places": [{"id": "deepmap", "places": [{"name": "Madjedbebe", "date": "Excavated 2012 and 2015", "ll": [-12.5, 132.883], "z": 7, "text": "A rock shelter on Mirarr Country in Arnhem Land. The 2017 paper dates the first occupation to around 65,000 years ago; a 2018 review argues it is younger.", "src": "Clarkson et al., Nature 547 (2017); O’Connell et al., PNAS 115 (2018).", "url": "https://doi.org/10.1038/nature22968"}, {"name": "Lake Mungo", "date": "40,000–42,000 years ago", "ll": [-33.75, 143.083], "z": 7, "text": "In the Willandra Lakes, on the Country of the Paakantji, Ngiyampaa and Mutthi Mutthi peoples. Mungo Lady was found in 1968 and Mungo Man in 1974. Mungo Man was returned to Country on 17 November 2017.", "src": "National Museum of Australia, “Mungo Lady”.", "url": "https://www.nma.gov.au/defining-moments/resources/mungo-lady"}, {"name": "Cape Inscription, Dirk Hartog Island", "date": "25–27 October 1616 · February 1697", "ll": [-25.48, 112.97], "z": 8, "text": "On Malgana Country at Shark Bay. The Eendracht’s crew left an inscribed pewter plate on a post. Vlamingh found it in 1697 and left a new plate.", "src": "Rijksmuseum, Dirck Hartogh dish, NG-NM-825.", "url": "https://www.rijksmuseum.nl/en/collection/object/Dirck-Hartogh-dish--9caeb003fe931f8c3e89f27d1732a103"}, {"name": "Houtman Abrolhos · Morning Reef", "date": "4 June 1629", "ll": [-28.4903, 113.7933], "z": 8, "text": "The Batavia struck Morning Reef in the early hours. Most of the survivors reached the nearby islands.", "src": "Pelsaert’s journal, trans. van Huystee (1994).", "url": "https://museum.wa.gov.au/maritime-archaeology-db/sites/default/files/no._136_pelsaertjournal.pdf"}, {"name": "Murchison River mouth", "date": "1629", "ll": [-27.7075, 114.16], "z": 8, "text": "Wouter Loos and Jan Pelgrom de Bye were put ashore on the mainland, near here according to the Western Australian Museum. Other places have been proposed. Nothing more was heard of them.", "src": "Pelsaert’s journal, trans. van Huystee (1994); Western Australian Museum.", "url": "https://museum.wa.gov.au/maritime-archaeology-db/sites/default/files/no._136_pelsaertjournal.pdf"}, {"name": "Kamay – Botany Bay (next: Part Two)", "date": "29 April 1770 (Cook’s date)", "ll": [-34.004, 151.226], "z": 8, "text": "Cook’s first landing on the east coast. The next investigation, The Claim, starts here.", "src": "Cook’s Endeavour journal, National Library of Australia, MS 1.", "url": "https://nla.gov.au/nla.obj-228958440"}, {"name": "Possession Island (next: Part Two)", "date": "22 August 1770 (Cook’s date)", "ll": [-10.7267, 142.397], "z": 8, "text": "Bedanug, Thunadha, Bedhan Lag, Tuidin. Cook recorded taking possession of the east coast here.", "src": "National Museum of Australia, “Possession Island”.", "url": "https://www.nma.gov.au/exhibitions/endeavour-voyage/bedanug-thunadha-bedhan-lag-tuidin-possession-island"}]}], "games": [{"id": "gamebts", "events": [{"date": "About 65,000 years ago (or about 50,000–55,000)", "text": "People at Madjedbebe, by the two dates argued over"}, {"date": "40,000–42,000 years ago", "text": "The Lake Mungo burials"}, {"date": "25 October 1616", "text": "The Eendracht reaches Shark Bay; the plate is left"}, {"date": "4 June 1629", "text": "The Batavia strikes Morning Reef"}, {"date": "2 October 1629", "text": "Executions on Seals Island"}, {"date": "February 1697", "text": "Vlamingh finds the 1616 plate"}, {"date": "30 July 1768", "text": "Secret instructions to Cook"}, {"date": "29 April 1770", "text": "Cook at Kamay"}]}]};</script>
 <script src="assets/vendor/leaflet/leaflet.js"></script>
-<script src="assets/bonus.js?v=20261126a"></script>
-<script src="assets/app.js?v=20261126a"></script>
+<script src="assets/bonus.js?v=20261204h"></script>
+<script src="assets/app.js?v=20261204h"></script>
 </body>
 </html>
